@@ -205,22 +205,6 @@ Endpoints usados actualmente:
 
 ---
 
-## Guía para GitHub
-
-También quedó una guía rápida en:
-
-```text
-GITHUB_SETUP.md
-```
-
-Ahí está el paso a paso para:
-- inicializar Git
-- crear repo remoto
-- hacer push correctamente
-- evitar subir `node_modules`, `dist` y `.env`
-
----
-
 ## Decisiones importantes de configuración
 
 ### 1. Frontend separado del backend
